@@ -22,7 +22,7 @@ export default function App() {
       <ScrollProgress />
       {/* Sticky navigation bar with menu links and mobile toggle */}
       <Nav />
-      <main>
+      <main className="pt-16 md:pt-20">
         {/* Hero section: intro, headline, stats, terminal card */}
         <Hero />
         {/* Marquee scrolling list of tech stack items */}

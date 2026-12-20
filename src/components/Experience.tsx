@@ -25,7 +25,7 @@ export function Experience() {
         <Reveal>
           <div className="lg:sticky lg:top-28">
             <p className="font-mono text-xs uppercase tracking-[0.25em] text-muted">
-              2017 — now
+              2022 — now
             </p>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">
               A quick path from reporting automation to leading data platform
